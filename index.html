@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>屋顶构造交互式教学</title>
+    <script type="module" crossorigin src="/assets/index-BpW1k35s.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DRmCHO1g.css">
+  </head>
+  <body>
+    <div id="app">
+      <header id="header">
+        <h1>屋顶构造</h1>
+        <span class="subtitle">交互式教学演示</span>
+      </header>
+      <main id="main-content">
+        <aside id="legend-panel">
+          <h3>构造层次</h3>
+          <div id="legend-list"></div>
+        </aside>
+        <section id="viewport"></section>
+        <aside id="knowledge-panel">
+          <h3>知识卡片</h3>
+          <div id="knowledge-card" class="empty-state">
+            <p>点击左侧图例或3D模型中的层次<br/>查看详细构造知识</p>
+          </div>
+        </aside>
+      </main>
+      <footer id="control-bar">
+        <div class="slider-group">
+          <label for="explode-slider">爆炸展开</label>
+          <input type="range" id="explode-slider" min="0" max="100" value="0" />
+          <button id="explode-auto-btn">自动演示</button>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
